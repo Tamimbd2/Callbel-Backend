@@ -2,4 +2,6 @@ node_modules
 .vercel
 .example.env
 .serviceAccountKey.json
-config.bat
+
+# env files (secrets - never commit)
+.env*
