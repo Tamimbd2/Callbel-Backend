@@ -4,4 +4,6 @@ node_modules
 .serviceAccountKey.json
 
 # env files (secrets - never commit)
-config.bat
+
+# env files (secrets - never commit)
+.env*
